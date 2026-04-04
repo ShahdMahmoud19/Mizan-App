@@ -1,16 +1,22 @@
 # mizan_app
 
-A new Flutter project.
+⚖️ Mizan — Personal Finance App
 
-## Getting Started
+A personal finance app built with Flutter to help you
 
-This project is a starting point for a Flutter application.
+take control of your money. Track your salary and bank balance,
 
-A few resources to get you started if this is your first Flutter project:
+manage your monthly installments, convert currencies to USD,
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+and organize your expenses using the 50/30/20 budgeting rule.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+💰 Built with Flutter • Hive (local storage) • No internet needed
+
+📊 50/30/20 rule to organize your monthly expenses
+
+💱 Supports 26+ currencies including all Arab countries
+
+📋 Add and track your monthly installments easily
+
+🌍 Fully supports Arabic with RTL layout
+ to see it here is the link 🔗:https://youtube.com/shorts/X1leJIXgJIg?si=1pfw8ORqyuBjC0Ei
